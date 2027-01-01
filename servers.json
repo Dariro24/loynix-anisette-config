@@ -1,0 +1,8 @@
+{
+  "servers": [
+    {
+      "name": "Loynix Anisette",
+      "address": "https://anisette-v3-server-latest-fdr6.onrender.com"
+    }
+  ]
+}
